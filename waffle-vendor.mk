@@ -1652,17 +1652,14 @@ PRODUCT_PACKAGES += \
     com.qti.node.customhwnode \
     com.qti.node.depth \
     com.qti.node.depthprovider \
-    com.qti.node.dewarp \
     com.qti.node.dummydepth \
     com.qti.node.dummyrtb \
     com.qti.node.dummysat \
     com.qti.node.eisv2 \
-    com.qti.node.eisv3 \
     com.qti.node.evadepth \
     com.qti.node.evs \
     com.qti.node.fcv \
     com.qti.node.formatconversion \
-    com.qti.node.gme \
     com.qti.node.gpu \
     com.qti.node.gyrornn \
     com.qti.node.hdr10pgen \
@@ -1910,13 +1907,16 @@ PRODUCT_PACKAGES += \
     com.qti.sensor.imx888 \
     com.qti.sensor.lyt808 \
     com.qti.sensor.ov64b40_tele \
-    com.oplus.node.mvgsat \
-    com.oplus.node.preview \
     com.oplus.node.sstabdefer \
     com.oplus.node.sstabgme \
     com.oplus.node.sstabphoto \
-    com.oplus.node.sstabrealt \
     camera.oemlayer \
+    com.oplus.node.mvgsat \
+    com.oplus.node.preview \
+    com.oplus.node.sstabrealt \
+    com.qti.node.dewarp \
+    com.qti.node.eisv3 \
+    com.qti.node.gme \
     lib2DSlender \
     libAF \
     libAIEngine \
